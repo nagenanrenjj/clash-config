@@ -1,0 +1,8 @@
+# Source: https://raw.githubusercontent.com/liandu2024/clash/refs/heads/main/list/MetaAi.list
+# Converted to Clash classical ruleset for subconverter
+payload:
+  - "DOMAIN-SUFFIX,meta.ai"
+  - "DOMAIN-SUFFIX,metademolab.com"
+  - "DOMAIN-SUFFIX,genspark.ai"
+  - "DOMAIN-SUFFIX,manus.im"
+  - "DOMAIN-SUFFIX,skywork.ai"

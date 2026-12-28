@@ -1,0 +1,7 @@
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/PlayStation/PlayStation.list
+# Converted to Clash classical ruleset for subconverter
+payload:
+  - "DOMAIN-SUFFIX,playstation.com"
+  - "DOMAIN-SUFFIX,playstation.net"
+  - "DOMAIN-SUFFIX,playstationnetwork.com"
+  - "DOMAIN-SUFFIX,sonyentertainmentnetwork.com"

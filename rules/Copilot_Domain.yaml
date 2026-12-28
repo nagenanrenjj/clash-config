@@ -1,0 +1,5 @@
+# Source: https://raw.githubusercontent.com/liandu2024/clash/refs/heads/main/list/Copilot.list
+# Converted to Clash classical ruleset for subconverter
+payload:
+  - "DOMAIN,copilot.microsoft.com"
+  - "DOMAIN-SUFFIX,bing.com"

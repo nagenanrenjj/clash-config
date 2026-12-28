@@ -1,0 +1,9 @@
+# Source: https://raw.githubusercontent.com/liandu2024/clash/refs/heads/main/list/Claude.list
+# Converted to Clash classical ruleset for subconverter
+payload:
+  - "DOMAIN-SUFFIX,clau.de"
+  - "DOMAIN-SUFFIX,claude.com"
+  - "DOMAIN-SUFFIX,claudemcpclient.com"
+  - "DOMAIN-SUFFIX,claudeusercontent.com"
+  - "DOMAIN-SUFFIX,anthropic.com"
+  - "DOMAIN-SUFFIX,claude.ai"
